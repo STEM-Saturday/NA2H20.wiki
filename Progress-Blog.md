@@ -1,1 +1,0 @@
-Here's where we record our progress!
